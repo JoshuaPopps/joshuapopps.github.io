@@ -2,7 +2,7 @@
   "section": "Bikes",
   "intro": {
     "heading": "The bikes.",
-    "lede": "Three features, three spreads — a build, a photo story, and an heirloom."
+    "lede": "Built, rescued, inherited — three old Harleys, three different ways home."
   },
   "bikes": [
     {
@@ -228,11 +228,38 @@
               "note": "3-inch round, chromed steel, 4-inch stem"
             },
             {
+              "name": "Kill Scum Speed Cult etched round mirror",
+              "url": "https://www.killscumspeedcult.com/product-page/etched-motorcycle-chopper-mirrors",
+              "note": "3-inch round, chromed steel, 4-inch stem"
+            },
+            {
+              "name": "Kill Scum Speed Cult etched round mirror",
+              "url": "https://www.killscumspeedcult.com/product-page/etched-motorcycle-chopper-mirrors",
+              "note": "3-inch round, chromed steel, 4-inch stem"
+            },
+            {
+              "name": "Kill Scum Speed Cult etched round mirror",
+              "url": "https://www.killscumspeedcult.com/product-page/etched-motorcycle-chopper-mirrors",
+              "note": "3-inch round, chromed steel, 4-inch stem"
+            },
+            {
               "name": "Chrome half-moon floorboards",
               "url": null
             },
             {
               "name": "No gauges — phone speedometer",
+              "url": null
+            },
+            {
+              "name": "Chrome half-moon floorboards",
+              "url": null
+            },
+            {
+              "name": "Chrome half-moon floorboards",
+              "url": null
+            },
+            {
+              "name": "Chrome half-moon floorboards",
               "url": null
             },
             {
@@ -439,7 +466,7 @@
       "chapter": "Chapter three",
       "feature": "Heritage feature",
       "heading": "’47 Knucklehead — the heirloom.",
-      "story": "Dad’s Knucklehead. A 74ci FL that’s been in the family longer than I’ve been riding, and the one that matters most. She’s a bitsa — a chopper built from the best parts of different eras, because that’s how bikes like her stayed alive. The heart is 1947: Knucklehead engine and transmission. Under it sits a ’56½ Panhead frame. Out front, a ’78 Shovelhead dual-disc front end. Performance Machine brakes and an S&S Super E finish the recipe — newer hardware where it counts, old iron where it matters. No single year owns her, and that’s the point: every era gave her its best piece, and somebody along the way knew enough to bolt them together. She’s coming back to life in 2027 — slowly, properly, and with the story told as it happens.",
+      "story": "The Popps family Knucklehead. A 74ci FL that’s been in the family longer than I’ve been riding, and the one that matters most. She’s a bitsa — a chopper built from the best parts of different eras, because that’s how bikes like her stayed alive. The heart is 1947: Knucklehead engine and transmission. Under it sits a ’56½ Panhead frame. Out front, a ’78 Shovelhead dual-disc front end. Performance Machine brakes and an S&S Super E finish the recipe — newer hardware where it counts, old iron where it matters. No single year owns her, and that’s the point: every era gave her its best piece, and somebody along the way knew enough to bolt them together. She’s coming back to life in 2027 — slowly, properly, and with the story told as it happens.",
       "photos": [
         {
           "title": "Plate I — The Knucklehead",
