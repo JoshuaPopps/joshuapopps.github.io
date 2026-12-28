@@ -1,20 +1,12 @@
 {
   "order": [
-    "nerd",
     "about",
     "bikes",
     "photos",
+    "nerd",
     "contact"
   ],
   "sections": [
-    {
-      "id": "nerd",
-      "kicker": "Nerd Shit",
-      "heading": "Built in the garage. Given away.",
-      "lede": "",
-      "dark": true,
-      "blocks": []
-    },
     {
       "id": "about",
       "kicker": "About",
@@ -46,6 +38,14 @@
       "heading": "Shot on the road.",
       "lede": "Black-and-white, mostly. Old iron, desert light, no filters doing the talking. Tap a frame to see it big.",
       "dark": false,
+      "blocks": []
+    },
+    {
+      "id": "nerd",
+      "kicker": "Nerd Shit",
+      "heading": "Built in the garage. Given away.",
+      "lede": "",
+      "dark": true,
       "blocks": []
     },
     {
