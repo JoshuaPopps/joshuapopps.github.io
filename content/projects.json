@@ -1,0 +1,13 @@
+{
+  "heading": "Built in the garage. Given away.",
+  "lede": "",
+  "projects": [
+    {
+      "title": "GitHub",
+      "blurb": "The code behind the tools, built in the open. Take what helps, pass it on.",
+      "link": "https://github.com/JoshuaPopps",
+      "link_label": "github.com/JoshuaPopps",
+      "order": 1
+    }
+  ]
+}
