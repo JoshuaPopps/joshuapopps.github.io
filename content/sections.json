@@ -1,12 +1,20 @@
 {
   "order": [
+    "nerd",
     "about",
     "bikes",
-    "nerd",
     "photos",
     "contact"
   ],
   "sections": [
+    {
+      "id": "nerd",
+      "kicker": "Nerd Shit",
+      "heading": "Built in the garage. Given away.",
+      "lede": "",
+      "dark": true,
+      "blocks": []
+    },
     {
       "id": "about",
       "kicker": "About",
@@ -30,14 +38,6 @@
       "heading": "The bikes.",
       "lede": "Built, rescued, inherited — three old Harleys, three different ways home.",
       "dark": false,
-      "blocks": []
-    },
-    {
-      "id": "nerd",
-      "kicker": "Nerd Shit",
-      "heading": "Built in the garage. Given away.",
-      "lede": "",
-      "dark": true,
       "blocks": []
     },
     {
