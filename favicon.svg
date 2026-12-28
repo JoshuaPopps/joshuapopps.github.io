@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<rect width="512" height="512" fill="#0c0c0b"/>
+<path d="M14 158 L176 158 L142 188 L14 188 Z" fill="#e8e0cf"/>
+<path d="M6 224 L162 224 L128 256 L6 256 Z" fill="#c2511c"/>
+<path d="M24 292 L172 292 L140 322 L24 322 Z" fill="#e8e0cf"/>
+<!-- cranium swept back to a point, brow, face, upper teeth -->
+<path fill="#e8e0cf" d="M148 238 C170 150 252 84 348 84 C424 84 472 140 474 206 C475 240 462 268 448 288 L448 348 L430 348 L430 322 L412 322 L412 348 L394 348 L394 322 L376 322 L376 348 L358 348 L358 322 L340 322 L340 348 L320 348 C302 348 292 336 288 322 L238 322 C196 322 162 286 148 238 Z"/>
+<!-- lower jaw -->
+<path fill="#e8e0cf" d="M292 366 L330 366 L330 384 L348 384 L348 366 L366 366 L366 384 L384 384 L384 366 L402 366 L402 384 L420 384 L420 366 L448 366 L442 398 C396 416 330 414 300 396 C290 388 288 376 292 366 Z"/>
+<!-- eye socket, angular -->
+<path fill="#0c0c0b" d="M356 192 L420 204 L408 258 L352 252 L340 216 Z"/>
+<circle cx="384" cy="226" r="12" fill="#c2511c"/>
+<!-- nose -->
+<path fill="#0c0c0b" d="M436 264 L458 302 L424 304 Z"/>
+<!-- cheek cut -->
+<path fill="#0c0c0b" d="M292 286 C326 274 364 282 386 302 L358 318 C334 304 310 300 290 304 Z"/>
+<!-- temple crack -->
+<path stroke="#0c0c0b" stroke-width="7" stroke-linecap="round" fill="none" d="M270 110 L286 140 L264 162 L282 190"/>
+</svg>
