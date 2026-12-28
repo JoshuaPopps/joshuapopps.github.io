@@ -1,0 +1,12 @@
+/* TEAM */
+  Joshua Popps — bikes, photos, tools
+  Site: https://joshuapopps.com
+  Contact: hello@joshuapopps.com
+
+/* THANKS */
+  Olivier Touron — Fat Boy night frame
+  Everyone who showed up after dark and let the camera keep it
+
+/* SITE */
+  Hand-built HTML. No accounts, no ads.
+  Standards: HTML, CSS, vanilla JS
