@@ -80,14 +80,14 @@
       "name": "Front Row 6 at Wilson",
       "dek": "Front Row 6, at Wilson.",
       "archive": 1,
-      "writeup": "Front Row 6 at Wilson — one frame in the archive, and sometimes one frame is the whole story. It's on the page; if it earns its place, it'll stand alone and proud."
+      "writeup": "Front Row 6 at Wilson — one frame, and sometimes one frame is the whole story. It's on the page; if it earns its place, it'll stand alone and proud."
     },
     {
       "slug": "prowl-2025-friday",
       "name": "The Prowl — Friday 2025",
       "dek": "Prowl Friday, 2025.",
       "archive": 49,
-      "writeup": "Prowl Friday, 2025 — the first night, when everybody's still fresh and the dust hasn't settled into everything yet. Culled from a deep archive; the night deserved a proper edit."
+      "writeup": "Prowl Friday, 2025 — the first night, when everybody's still fresh and the dust hasn't settled into everything yet. The night deserved a proper edit."
     },
     {
       "slug": "prowl-saturday-2025",
@@ -108,7 +108,7 @@
       "name": "Lust in the Dust 2024",
       "dek": "Desert dust and old iron, 2024.",
       "archive": 59,
-      "writeup": "Lust in the Dust, 2024 — desert light, old iron, and dust on everything including the photographer. A big archive from a big weekend; the frames culled down to the ones that tell it true."
+      "writeup": "Lust in the Dust, 2024 — desert light, old iron, and dust on everything including the photographer. A big weekend; the frames that tell it true."
     },
     {
       "slug": "lust-in-the-dust-2025",
@@ -129,7 +129,7 @@
       "name": "Sportster Night at Eleven10",
       "dek": "Sportsters at Eleven10.",
       "archive": 2,
-      "writeup": "Sportster Night at Eleven10 — the little bikes get their evening. Two frames in the archive, on the page. Small displacement, same religion."
+      "writeup": "Sportster Night at Eleven10 — the little bikes get their evening. Two frames, on the page. Small displacement, same religion."
     },
     {
       "slug": "az-bike-week-2026",
@@ -143,7 +143,7 @@
   "photos": [
     {
       "title": "The three of them",
-      "caption": "The three of them — ’47 Knucklehead, ’90 Softail, ’90s Fatboy",
+      "caption": "The three of them — ’47 Knucklehead, ’90 Softail, ’95 Fat Boy",
       "alt": "Three old Harleys in black and white, chrome catching desert light",
       "credit": "Joshua Popps",
       "chapter": "intro",
@@ -655,21 +655,6 @@
       "status": "published",
       "placeholder": null,
       "source": "media/jevan-and-maggie-watching-the-band.jpg"
-    },
-    {
-      "title": "Bonding",
-      "caption": "Bonding · Photo: Joshua Popps",
-      "alt": "Bonding",
-      "credit": "Joshua Popps",
-      "chapter": "best-29",
-      "albums": [
-        "faces"
-      ],
-      "favorite": false,
-      "wide": false,
-      "status": "published",
-      "placeholder": null,
-      "source": "media/bonding.jpg"
     },
     {
       "title": "Untitled",
