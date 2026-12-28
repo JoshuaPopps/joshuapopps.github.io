@@ -1,0 +1,21 @@
+{
+  "heading": "Say hello.",
+  "note": "No forms, no fuss. Just say hello:",
+  "links": [
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/keyser_roll_soze/",
+      "value": "@keyser_roll_soze"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:hello@joshuapopps.com",
+      "value": "hello@joshuapopps.com"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/JoshuaPopps",
+      "value": "JoshuaPopps"
+    }
+  ]
+}
