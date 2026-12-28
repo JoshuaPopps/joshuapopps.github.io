@@ -1,0 +1,60 @@
+{
+  "order": [
+    "about",
+    "bikes",
+    "nerd",
+    "photos",
+    "contact"
+  ],
+  "sections": [
+    {
+      "id": "about",
+      "kicker": "About",
+      "heading": "The road is freedom.",
+      "lede": "",
+      "dark": false,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "I'm Joshua Popps. Kerouac got me young — the world is bigger than the town you grew up in. I ride old Harleys, fix my own stuff, and build tools that help people do the same.",
+          "align": "left",
+          "size": "M",
+          "theme": "bone",
+          "space": "normal"
+        }
+      ]
+    },
+    {
+      "id": "bikes",
+      "kicker": "Bikes",
+      "heading": "The bikes.",
+      "lede": "Three features, three spreads — a build, a photo story, and an heirloom.",
+      "dark": false,
+      "blocks": []
+    },
+    {
+      "id": "nerd",
+      "kicker": "Nerd Shit",
+      "heading": "Built in the garage. Given away.",
+      "lede": "",
+      "dark": true,
+      "blocks": []
+    },
+    {
+      "id": "photos",
+      "kicker": "Photos",
+      "heading": "Shot on the road.",
+      "lede": "Black-and-white, mostly. Old iron, desert light, no filters doing the talking. Tap a frame to see it big.",
+      "dark": false,
+      "blocks": []
+    },
+    {
+      "id": "contact",
+      "kicker": "Contact",
+      "heading": "Say hello.",
+      "lede": "No forms, no fuss. Just say hello:",
+      "dark": false,
+      "blocks": []
+    }
+  ]
+}
