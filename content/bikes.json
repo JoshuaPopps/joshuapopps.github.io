@@ -1,0 +1,555 @@
+{
+  "section": "Bikes",
+  "intro": {
+    "heading": "The bikes.",
+    "lede": "Three features, three spreads — a build, a photo story, and an heirloom."
+  },
+  "bikes": [
+    {
+      "id": "gremlin-90-softail",
+      "chapter": "Chapter one",
+      "feature": "Build feature",
+      "heading": "’90 Softail.",
+      "story": "The chopper. Long fork, skinny front, black tank and a solo seat — built from a marketplace find, wired clean, and ridden hard. She’s the one that taught me what a sorted Evo feels like.",
+      "photos": [
+        {
+          "title": "The Softail",
+          "caption": "’90 Softail — long fork, skinny front, no apologies",
+          "alt": "1990 Softail chopper in profile, black tank and solo seat, long front fork with skinny laced front wheel",
+          "credit": "Joshua Popps",
+          "wide": false,
+          "status": "published",
+          "placeholder": null,
+          "source": "media/the-softail.jpg"
+        },
+        {
+          "title": "In the driveway",
+          "caption": "’90 Softail in the driveway",
+          "alt": "1990 Softail chopper parked in a driveway in daylight, black Evo chopper with tall bars and slash pipes",
+          "credit": "Joshua Popps",
+          "wide": false,
+          "status": "published",
+          "placeholder": null,
+          "source": "media/in-the-driveway.jpg"
+        },
+        {
+          "title": "Evo heart",
+          "caption": "’90 Softail · Evo heart",
+          "alt": "Close-up of the 1990 Softail Evolution V-twin engine, round air cleaner and chrome slash pipes",
+          "credit": "Joshua Popps",
+          "wide": false,
+          "status": "published",
+          "placeholder": null,
+          "source": "media/evo-heart.jpg"
+        },
+        {
+          "title": "At home",
+          "caption": "’90 Softail at home in the garage",
+          "alt": "1990 Softail chopper in profile in the garage, black tank, solo seat and long front fork",
+          "credit": "Joshua Popps",
+          "wide": false,
+          "status": "published",
+          "placeholder": null,
+          "source": "media/at-home.jpg"
+        },
+        {
+          "title": "As she sits now",
+          "caption": "’90 Softail — as she sits now, blacked-out in the garage",
+          "alt": "1990 Softail chopper in profile in the garage, black tank, solo seat, tall bars, long fork and slash-cut pipes",
+          "credit": "Joshua Popps",
+          "wide": false,
+          "status": "published",
+          "placeholder": null,
+          "source": "media/as-she-sits-now.jpg"
+        }
+      ],
+      "parts": [
+        {
+          "name": "Front end",
+          "items": [
+            {
+              "name": "39mm Sportster narrow front end, 31-inch / +6 fork tubes",
+              "url": null,
+              "note": "donor front end"
+            },
+            {
+              "name": "Lowbrow 21\" ribbed spool wheel, chrome",
+              "url": "https://www.lowbrowcustoms.com/products/lowbrow-customs-21-inch-ribbed-spool-hub-wheel-chrome"
+            },
+            {
+              "name": "Shinko Super Classic 270 front tire, 3.00-21",
+              "url": "https://www.lowbrowcustoms.com/products/shinko-motorcycle-tires-super-classic-270-front-motorcycle-tire-3-00-21-57s"
+            },
+            {
+              "name": "Prism Supply 4.5\" round LED headlight",
+              "url": "https://www.lowbrowcustoms.com/products/prism-supply-co-4-1-2-inch-round-led-headlight"
+            },
+            {
+              "name": "Marion Metalworks headlight mount",
+              "url": "https://www.lowbrowcustoms.com/products/marion-metalworks-universal-headlight-mounting-bracket-eyebrow-delete"
+            }
+          ]
+        },
+        {
+          "name": "Tanks & body",
+          "items": [
+            {
+              "name": "WX 2.25-gallon split gas tanks",
+              "url": "https://www.lowbrowcustoms.com/products/wx-split-gas-tanks-bolt-on-for-1936-1984-big-twin-harley-davidsons-2-25-gallon"
+            },
+            {
+              "name": "WX tank mounting kit, 1985-1999 Softail",
+              "url": "https://www.lowbrowcustoms.com/products/mounting-kit-for-wx-gas-tanks-1985-1999-harley-davidson-softails"
+            },
+            {
+              "name": "MID-USA stock-style gas cap set",
+              "url": "https://www.ebay.com/itm/264849908657",
+              "note": "vented + non-vented pair, 80001/80002"
+            },
+            {
+              "name": "Cycle Standard bobbed rear fender, 1984-1999 Softail",
+              "url": "https://www.lowbrowcustoms.com/products/cycle-standard-bobbed-rear-fender-with-1973-up-light-mount-for-1984-1999-harley-davidson-softail"
+            },
+            {
+              "name": "LePera Cobra solo seat, 1984-1999 Softail",
+              "url": "https://www.lowbrowcustoms.com/products/lepera-cobra-seat-smooth-fits-1984-1999-harley-davidson-softail"
+            },
+            {
+              "name": "Chrome oil tank",
+              "url": null
+            },
+            {
+              "name": "Stock taillight",
+              "url": null
+            },
+            {
+              "name": "Paughco 38\" Super Slash muffler set",
+              "url": "https://www.paughcoparts.com/products/exhaust-systems-for-1984-1999-evolution-softails?variant=39692608372817",
+              "note": "731S2M, 1-3/4\", 1984-1999 Evo Softail"
+            }
+          ]
+        },
+        {
+          "name": "Engine & ignition",
+          "items": [
+            {
+              "name": "Harley CV40 carburetor, rebuilt",
+              "url": null,
+              "note": "40mm constant-velocity, originally built by Keihin; rebuilt on the show"
+            },
+            {
+              "name": "Malcom Supply all-seeing-eye CV40 cap",
+              "url": "https://www.webike.id/en/sd/25951103",
+              "note": "sandblast aluminum, made in Tokyo"
+            },
+            {
+              "name": "Dynatek 2000i electronic ignition",
+              "url": "https://www.lowbrowcustoms.com/products/dynatek-2000i-d2ki-1p-programmable-ignition-kit-for-harley-davidson"
+            },
+            {
+              "name": "Gasbox Dog Dish air cleaner",
+              "url": "https://www.lowbrowcustoms.com/products/gasbox-dog-dish-air-cleaner-cv-carb"
+            },
+            {
+              "name": "Gasbox choke relocation bracket",
+              "url": null,
+              "note": ""
+            },
+            {
+              "name": "Lowbrow radius breather bolts, Evo",
+              "url": "https://www.lowbrowcustoms.com/products/radius-harley-davidson-evo-breather-bolts-chrome-plated"
+            }
+          ]
+        },
+        {
+          "name": "Wiring",
+          "items": [
+            {
+              "name": "Gremlin Wiring 1989-1999 Softail harness kit",
+              "url": "https://gremlinwiring.com/products/softail-kit-1989-1990"
+            },
+            {
+              "name": "Lowbrow weatherproof key switch",
+              "url": "https://www.lowbrowcustoms.com/products/weatherproof-starter-ignition-key-switch-chrome-bezel"
+            },
+            {
+              "name": "Gasbox Strong Arm top motor mount",
+              "url": "https://www.lowbrowcustoms.com/products/the-gasbox-strong-arm-top-motor-mount-with-oem-71425-77-ignition-switch-mount-1948-84-harley-big-twins"
+            },
+            {
+              "name": "Cloth-covered wire",
+              "url": null,
+              "note": ""
+            },
+            {
+              "name": "Scratch-built wooden fuse box",
+              "url": null,
+              "note": "one-off, built on the show"
+            },
+            {
+              "name": "Hawthorn single-breaker mount",
+              "url": null
+            }
+          ]
+        },
+        {
+          "name": "Controls",
+          "items": [
+            {
+              "name": "Tall chrome handlebars",
+              "url": null
+            },
+            {
+              "name": "Bates Jackhammer grips",
+              "url": null
+            },
+            {
+              "name": "Chrome risers",
+              "url": null
+            },
+            {
+              "name": "Kill Scum Speed Cult etched round mirror",
+              "url": "https://www.killscumspeedcult.com/product-page/etched-motorcycle-chopper-mirrors",
+              "note": "3-inch round, chromed steel, 4-inch stem"
+            },
+            {
+              "name": "Kill Scum Speed Cult etched round mirror",
+              "url": "https://www.killscumspeedcult.com/product-page/etched-motorcycle-chopper-mirrors",
+              "note": "3-inch round, chromed steel, 4-inch stem"
+            },
+            {
+              "name": "Kill Scum Speed Cult etched round mirror",
+              "url": "https://www.killscumspeedcult.com/product-page/etched-motorcycle-chopper-mirrors",
+              "note": "3-inch round, chromed steel, 4-inch stem"
+            },
+            {
+              "name": "Kill Scum Speed Cult etched round mirror",
+              "url": "https://www.killscumspeedcult.com/product-page/etched-motorcycle-chopper-mirrors",
+              "note": "3-inch round, chromed steel, 4-inch stem"
+            },
+            {
+              "name": "Chrome half-moon floorboards",
+              "url": null
+            },
+            {
+              "name": "No gauges — phone speedometer",
+              "url": null
+            },
+            {
+              "name": "Chrome half-moon floorboards",
+              "url": null
+            },
+            {
+              "name": "Chrome half-moon floorboards",
+              "url": null
+            },
+            {
+              "name": "Chrome half-moon floorboards",
+              "url": null
+            }
+          ]
+        },
+        {
+          "name": "Wheels & brakes",
+          "items": [
+            {
+              "name": "Stock rear spoked wheel with disc brake",
+              "url": null
+            },
+            {
+              "name": "No front brake — spool hub",
+              "url": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fat-boy-95",
+      "chapter": "Chapter two",
+      "feature": "Photo feature",
+      "heading": "’95 Fat Boy.",
+      "story": "She started life at Pure Steel Custom Cycles on Grand Avenue in Phoenix — back when they were turning brand-new Harleys into customs, before the magazine giveaways and the Diamondbacks mascot bike. Pure Steel’s gone now, folded in the early 2000s like most of the manufactured-custom boom. She’s still here. Somewhere along the way she spent a while as a little shop bike at Naked Fab, before I picked her up off Marketplace down south. By the time she got to me she needed some TLC. Wyatt Gatling tank in raw steel, Cycle Standard bobbed rear fender, LePera Bare Bones pleated seat, Motone Eldorado tail light, chrome Fat Tiller bars, Paughco slash-cut drag pipes, slammed down where she belongs on Progressive 422s, front lowered and tuned to match. Billy Lane’s Fat Boys got in my head early and never left. S&S Super E, Lowbrow bits where they count — nothing on her that doesn’t earn its keep.",
+      "photos": [
+        {
+          "title": "At night",
+          "caption": "’95 Fat Boy at night — raw tank, bobbed fender, solo seat · Photo: Olivier Touron",
+          "alt": "1995 Fat Boy in black and white at a nighttime gathering, raw tank, bobbed rear fender and solo seat",
+          "credit": "Olivier Touron",
+          "wide": true,
+          "status": "published",
+          "placeholder": null,
+          "source": "media/at-night.jpg"
+        },
+        {
+          "title": "Sunset, front three-quarter",
+          "caption": "’95 Fat Boy — front three-quarter at sunset, low bars and spoked front · Photo: Joshua Popps",
+          "alt": "1995 Fat Boy from the front three-quarter at sunset, low bars, spoked front wheel and raw tank",
+          "credit": "Joshua Popps",
+          "wide": false,
+          "status": "published",
+          "placeholder": null,
+          "source": "media/sunset-front-three-quarter.jpg"
+        },
+        {
+          "title": "As she came to me",
+          "caption": "As she came to me · ’95 Fat Boy — teal patina tins, full fenders, S&S teardrop · Photo: Joshua Popps",
+          "alt": "1995 Fat Boy in profile as Joshua got it, teal patina tins, full valanced fenders, S&S teardrop air cleaner, spoked wheels and drag pipes",
+          "credit": "Joshua Popps",
+          "wide": false,
+          "status": "published",
+          "placeholder": null,
+          "source": "media/as-she-came-to-me.jpg"
+        }
+      ],
+      "parts": [
+        {
+          "name": "Engine",
+          "items": [
+            {
+              "name": "S&S Cycle Super E carburetor",
+              "url": "https://www.lowbrowcustoms.com/collections/restricted-shipping-carb/products/s-s-cycle-super-e-carburetor-kit-1993-99-harley-davidson-big-twin",
+              "note": "1993–99 Big Twin kit"
+            },
+            {
+              "name": "Prism Supply Bristol breather air cleaner",
+              "url": "https://prismmotorcycles.com/products/bristol-breather",
+              "note": "tumbled finish, S&S Super E/G fitment, aluminum with stainless mesh screen"
+            },
+            {
+              "name": "Stock electronic ignition",
+              "url": null
+            },
+            {
+              "name": "Andrews EV27 cam",
+              "url": "https://www.denniskirk.com/andrews/ev27-grind-cam-291127.ph51340.prd/H51340.sku",
+              "note": "EV27 grind, 291127"
+            }
+          ]
+        },
+        {
+          "name": "Exhaust",
+          "items": [
+            {
+              "name": "Paughco 40\" slash-cut staggered duals",
+              "url": "https://www.paughcoparts.com/products/731s40-1",
+              "note": "731S40, 1-3/4\", 1984-1999 Evo Softail"
+            }
+          ]
+        },
+        {
+          "name": "Body",
+          "items": [
+            {
+              "name": "Wyatt Gatling 3.5-gallon bobbed gas tank",
+              "url": "https://www.denniskirk.com/wyatt-gatling/3-5-gallon-bobbed-gas-tank-38-0120.p1801541.prd/1801541.sku"
+            },
+            {
+              "name": "Cycle Standard bobbed rear fender, without light mount",
+              "url": "https://www.lowbrowcustoms.com/products/cycle-standard-bobbed-rear-fender-without-light-mount-for-1984-1999-harley-davidson-softail"
+            },
+            {
+              "name": "LePera Bare Bones pleated solo seat",
+              "url": "https://www.lowbrowcustoms.com/products/lepera-bare-bones-solo-seat-pleated-fits-1984-1999-harley-davidson-softail"
+            }
+          ]
+        },
+        {
+          "name": "Lighting",
+          "items": [
+            {
+              "name": "Motone Eldorado LED tail light — shot blasted aluminum",
+              "url": "https://www.lowbrowcustoms.com/products/motone-eldorado-led-tail-light-shot-blasted-aluminum"
+            },
+            {
+              "name": "Motone tail light adapter — shot blasted aluminum",
+              "url": "https://www.lowbrowcustoms.com/products/motone-motone-tail-light-adapter-shot-blasted-aluminum"
+            }
+          ]
+        },
+        {
+          "name": "Controls",
+          "items": [
+            {
+              "name": "Chrome Fat Tiller handlebars",
+              "url": "https://www.motosport.com/harddrive-fat-tiller-handlebars-114",
+              "note": "HardDrive 1-1/4\" oversized tubing, deep pullback, 3-1/2\" riser spacing"
+            },
+            {
+              "name": "GMA black hand controls",
+              "url": "https://beltdrives.com/gma-brakescontrols/gma-handlebar-controls"
+            },
+            {
+              "name": "GMA chrome forward controls",
+              "url": "https://beltdrives.com/gma-brakescontrols/gma-floorboard-controls",
+              "note": "GMA-FC-100-C"
+            },
+            {
+              "name": "Flying Monkey grips — black and white stripes, 1 inch",
+              "url": "https://www.lowbrowcustoms.com/products/flying-monkey-grips-black-and-white-stripes-1-inch"
+            },
+            {
+              "name": "Colony Machine #2094-4 handlebar riser Allen bolt kit, chrome",
+              "url": "https://www.lowbrowcustoms.com/products/colony-machine-2094-4-handlebar-riser-chrome-allen-bolt-kit-1-2-13-x-2-1-2-inches",
+              "note": "1/2-13 x 2-1/2\", FLST"
+            },
+            {
+              "name": "39mm solid handlebar riser bushings — aluminum",
+              "url": "https://www.lowbrowcustoms.com/products/39mm-solid-handlebar-riser-bushings-raw-aluminum"
+            },
+            {
+              "name": "Cycle Standard throttle cable, OEM #56356-92",
+              "url": "https://www.lowbrowcustoms.com/products/cycle-standard-throttle-cable-oem-56356-92-harley-dyna-1992-1995",
+              "note": "Harley Dyna 1992-1995 fitment"
+            },
+            {
+              "name": "Cycle Standard throttle idle cable, OEM #55355-92",
+              "url": "https://www.lowbrowcustoms.com/products/cycle-standard-throttle-idle-cable-oem-55355-92-harley-dyna-1992-1995",
+              "note": "Harley Dyna 1992-1995 fitment"
+            }
+          ]
+        },
+        {
+          "name": "Suspension",
+          "items": [
+            {
+              "name": "Progressive 422 Series shocks — 1989-1999 Softail",
+              "url": "https://www.cyclegear.com/parts/progressive-422-series-shocks-for-harley-softail-1989-1999",
+              "note": "up to 2\" lower than stock, adjustable preload, nitrogen-charged"
+            },
+            {
+              "name": "Lowered, tuned front suspension",
+              "url": null
+            }
+          ]
+        },
+        {
+          "name": "Brakes",
+          "items": [
+            {
+              "name": "GMA brake caliper",
+              "url": "https://beltdrives.com/gma-brakescontrols"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "knucklehead-47",
+      "chapter": "Chapter three",
+      "feature": "Heritage feature",
+      "heading": "’47 Knucklehead — the heirloom.",
+      "story": "Dad’s Knucklehead. A 74ci FL that’s been in the family longer than I’ve been riding, and the one that matters most. She’s a bitsa — a chopper built from the best parts of different eras, because that’s how bikes like her stayed alive. The heart is 1947: Knucklehead engine and transmission. Under it sits a ’56½ Panhead frame. Out front, a ’78 Shovelhead dual-disc front end. Performance Machine brakes and an S&S Super E finish the recipe — newer hardware where it counts, old iron where it matters. No single year owns her, and that’s the point: every era gave her its best piece, and somebody along the way knew enough to bolt them together. She’s coming back to life in 2027 — slowly, properly, and with the story told as it happens.",
+      "photos": [
+        {
+          "title": "Plate I — The Knucklehead",
+          "caption": "Plate I — ’47 Knucklehead, front three-quarter · Photo: Joshua Popps",
+          "alt": "1947 Knucklehead from the front three-quarter in the garage, headlight, green tank, Knucklehead motor and quilted seat",
+          "credit": "Joshua Popps",
+          "wide": true,
+          "status": "published",
+          "placeholder": null,
+          "source": "media/plate-i-the-knucklehead.jpg"
+        },
+        {
+          "title": "Plate II — Full front",
+          "caption": "Plate II — ’47 Knucklehead, full front, dual-disc front end · Photo: Joshua Popps",
+          "alt": "1947 Knucklehead head-on in the garage, tall bars, green front fender and dual-disc spoked front wheel",
+          "credit": "Joshua Popps",
+          "wide": false,
+          "status": "published",
+          "placeholder": null,
+          "source": "media/plate-ii-full-front.jpg"
+        },
+        {
+          "title": "Plate III — Super E",
+          "caption": "Plate III — S&S Super E detail, ’47 Knucklehead · Photo: Joshua Popps",
+          "alt": "Close-up of the 1947 Knucklehead engine with S and S Super E air cleaner, green tank and quilted seat",
+          "credit": "Joshua Popps",
+          "wide": false,
+          "status": "published",
+          "placeholder": null,
+          "source": "media/plate-iii-super-e.jpg"
+        }
+      ],
+      "parts": [
+        {
+          "name": "Engine",
+          "items": [
+            {
+              "name": "1947 Knucklehead FL engine",
+              "url": null,
+              "note": "74ci; internals to be documented"
+            }
+          ]
+        },
+        {
+          "name": "Transmission",
+          "items": [
+            {
+              "name": "1947 transmission",
+              "url": null
+            }
+          ]
+        },
+        {
+          "name": "Frame",
+          "items": [
+            {
+              "name": "1956-1/2 Panhead frame",
+              "url": null
+            }
+          ]
+        },
+        {
+          "name": "Front end",
+          "items": [
+            {
+              "name": "1978 Shovelhead dual-disc front end",
+              "url": null
+            }
+          ]
+        },
+        {
+          "name": "Brakes",
+          "items": [
+            {
+              "name": "Performance Machine brakes",
+              "url": "https://performancemachine.com/"
+            }
+          ]
+        },
+        {
+          "name": "Carb",
+          "items": [
+            {
+              "name": "S&S Cycle Super E carburetor",
+              "url": "https://www.cyclegear.com/parts/ss-super-e-carburetor-for-harley",
+              "note": "1.875-inch throat, 1.5625-inch venturi"
+            }
+          ]
+        },
+        {
+          "name": "Electrical",
+          "items": [
+            {
+              "name": "Ignition & wiring",
+              "url": null,
+              "note": "to be documented"
+            }
+          ]
+        },
+        {
+          "name": "Tins",
+          "items": [
+            {
+              "name": "Tank & fenders",
+              "url": null,
+              "note": "to be documented"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
