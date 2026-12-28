@@ -7,22 +7,136 @@
     {
       "slug": "bikes",
       "name": "Bikes",
-      "dek": "Old iron, long forks, no apologies."
+      "dek": "Old iron, long forks, no apologies.",
+      "writeup": "Old iron gets the portrait treatment here — long forks, raw tanks, chrome catching whatever light the night left behind. These aren't catalog shots. They're machines as they actually sit, ridden and wrenched and loved without apology."
     },
     {
       "slug": "faces",
       "name": "Faces",
-      "dek": "The people. No posing."
+      "dek": "The people. No posing.",
+      "writeup": "The people are the point. Nobody's posing, nobody's performing — just faces caught mid-laugh, mid-story, mid-night. If the bikes are the excuse, this is the reason everybody showed up."
     },
     {
       "slug": "night",
       "name": "Night",
-      "dek": "After dark, where it happens."
+      "dek": "After dark, where it happens.",
+      "writeup": "After dark is when it happens. Parking-lot light, flash on chrome, shadows doing half the composition. Black-and-white because color would lie about how these nights felt."
     },
     {
       "slug": "details",
       "name": "Details",
-      "dek": "Chrome, shadows, close up."
+      "dek": "Chrome, shadows, close up.",
+      "writeup": "Close up, where the work shows. Floorboards, front wheels, the small honest parts that carry the whole machine. A chopper is an argument made of details — here are a few worth reading."
+    },
+    {
+      "slug": "prowl",
+      "name": "The Prowl",
+      "dek": "Slow races, winners, and the night it all happened.",
+      "writeup": "The Prowl, as it happened — slow races, winners, and the beautiful chaos in between. Shot from inside the night, not from the fence. Proof we were there, together, after dark."
+    },
+    {
+      "slug": "bike-nights",
+      "name": "Bike Nights",
+      "dek": "Parking lots after dark — roadhouses, socials, and whoever showed up.",
+      "archive": 141,
+      "writeup": "Parking lots after dark: roadhouses, socials, and whoever showed up. The bikes line up, the people drift between them, and the camera just tries to keep up. More frames from the archive are being selected."
+    },
+    {
+      "slug": "on-the-road",
+      "name": "On the Road",
+      "dek": "Bisbee runs, cemetery gates, and roadside repairs.",
+      "writeup": "Bisbee runs, cemetery gates, roadside repairs — the miles between the destinations. The road is freedom, but it's also a kicked-over motor and friends waiting in the dust. Both belong in the record."
+    },
+    {
+      "slug": "2-wheel-tuesday",
+      "name": "2 Wheel Tuesday",
+      "dek": "Tuesday nights, two wheels, whoever showed up.",
+      "archive": 77,
+      "writeup": "Tuesday nights belong to two wheels. A weeknight ritual of old iron and familiar faces, shot the way it felt — grain, chrome, and nobody in a hurry to go home. Frames are being selected from the archive."
+    },
+    {
+      "slug": "garage-nights",
+      "name": "Garage Nights",
+      "dek": "After hours in the garage — wrenches, frames, no clock.",
+      "archive": 53,
+      "writeup": "After hours in the garage, where the real religion is practiced. Wrenches, frames on stands, and the quiet satisfaction of a thing coming back together. No clock, no audience — just the work and whoever stayed late."
+    },
+    {
+      "slug": "front-row-2025",
+      "name": "Front Row 2025",
+      "dek": "Front row, 2025 — the show from the rail.",
+      "archive": 51,
+      "writeup": "Front row, 2025 — the show from the rail, close enough to read the welds. Machines built to be looked at, photographed by somebody who'd rather ride them. The picks are being made now."
+    },
+    {
+      "slug": "front-row-pre-party-2025",
+      "name": "Front Row Pre Party 2025",
+      "dek": "The night before the show.",
+      "archive": 2,
+      "writeup": "The night before the show, when the energy is all anticipation. A small set of frames from the pre-party — being selected now, so the story starts before the gates open."
+    },
+    {
+      "slug": "front-row-6-at-wilson",
+      "name": "Front Row 6 at Wilson",
+      "dek": "Front Row 6, at Wilson.",
+      "archive": 1,
+      "writeup": "Front Row 6 at Wilson — one frame in the archive, and sometimes one frame is the whole story. It's being weighed for the page; if it earns its place, it'll stand alone and proud."
+    },
+    {
+      "slug": "prowl-2025-friday",
+      "name": "The Prowl — Friday 2025",
+      "dek": "Prowl Friday, 2025.",
+      "archive": 49,
+      "writeup": "Prowl Friday, 2025 — the first night, when everybody's still fresh and the dust hasn't settled into everything yet. Frames are being selected from a deep archive; the night deserves a proper edit."
+    },
+    {
+      "slug": "prowl-saturday-2025",
+      "name": "The Prowl — Saturday 2025",
+      "dek": "Prowl Saturday, 2025.",
+      "archive": 53,
+      "writeup": "Prowl Saturday, 2025 — the heart of it. By Saturday the weekend has its own gravity: races, faces, machines, and the kind of tired that feels earned. The selection is underway."
+    },
+    {
+      "slug": "prowl-pre-party-2025",
+      "name": "Prowl Pre Party 2025",
+      "dek": "Before the Prowl, 2025.",
+      "archive": 4,
+      "writeup": "Before the Prowl, 2025 — the gathering before the gathering. A handful of frames from the pre-party, being selected now. Every legend needs a first page."
+    },
+    {
+      "slug": "lust-in-the-dust-2024",
+      "name": "Lust in the Dust 2024",
+      "dek": "Desert dust and old iron, 2024.",
+      "archive": 59,
+      "writeup": "Lust in the Dust, 2024 — desert light, old iron, and dust on everything including the photographer. A big archive from a big weekend; the frames are being culled down to the ones that tell it true."
+    },
+    {
+      "slug": "lust-in-the-dust-2025",
+      "name": "Lust in the Dust 2025",
+      "dek": "Desert dust and old iron, 2025.",
+      "archive": 9,
+      "writeup": "Lust in the Dust, 2025 — back to the desert for another round. Fewer frames this year, which sometimes means every one of them counts. The picks are being made."
+    },
+    {
+      "slug": "moto-social",
+      "name": "Moto Social",
+      "dek": "Moto Social nights.",
+      "archive": 3,
+      "writeup": "Moto Social nights — the scene at its most social, faces first and machines second. A small set of frames, being selected now. Sometimes the best photo of a bike night has no bike in it."
+    },
+    {
+      "slug": "sportster-night-eleven10",
+      "name": "Sportster Night at Eleven10",
+      "dek": "Sportsters at Eleven10.",
+      "archive": 2,
+      "writeup": "Sportster Night at Eleven10 — the little bikes get their evening. Two frames in the archive, being weighed for the page. Small displacement, same religion."
+    },
+    {
+      "slug": "az-bike-week-2026",
+      "name": "2026 AZ Bike Week",
+      "dek": "Bike Week, 2026.",
+      "archive": 5,
+      "writeup": "2026 AZ Bike Week — the big week, shot from the edges where the real stuff happens. Frames are being selected from the archive; the spectacle can keep its brochure, we'll keep the night."
     }
   ],
   "favorites_note": "Favorites lead the Photos index — Joshua can re-pick anytime.",
@@ -195,7 +309,8 @@
       "chapter": "best-29",
       "albums": [
         "faces",
-        "night"
+        "night",
+        "bike-nights"
       ],
       "favorite": false,
       "wide": false,
@@ -242,7 +357,8 @@
       "chapter": "best-29",
       "albums": [
         "bikes",
-        "night"
+        "night",
+        "bike-nights"
       ],
       "favorite": true,
       "wide": false,
@@ -290,7 +406,8 @@
       "chapter": "best-29",
       "albums": [
         "bikes",
-        "night"
+        "night",
+        "bike-nights"
       ],
       "favorite": false,
       "wide": false,
@@ -305,7 +422,8 @@
       "credit": "Joshua Popps",
       "chapter": "best-29",
       "albums": [
-        "bikes"
+        "bikes",
+        "on-the-road"
       ],
       "favorite": true,
       "wide": false,
@@ -321,7 +439,8 @@
       "chapter": "best-29",
       "albums": [
         "bikes",
-        "night"
+        "night",
+        "on-the-road"
       ],
       "favorite": true,
       "wide": false,
@@ -337,7 +456,8 @@
       "chapter": "best-29",
       "albums": [
         "faces",
-        "night"
+        "night",
+        "bike-nights"
       ],
       "favorite": false,
       "wide": false,
@@ -383,7 +503,8 @@
       "chapter": "best-29",
       "albums": [
         "bikes",
-        "faces"
+        "faces",
+        "prowl"
       ],
       "favorite": false,
       "wide": false,
@@ -399,7 +520,8 @@
       "chapter": "best-29",
       "albums": [
         "bikes",
-        "faces"
+        "faces",
+        "on-the-road"
       ],
       "favorite": false,
       "wide": false,
@@ -414,7 +536,8 @@
       "credit": "Joshua Popps",
       "chapter": "best-29",
       "albums": [
-        "bikes"
+        "bikes",
+        "prowl"
       ],
       "favorite": false,
       "wide": false,
@@ -460,7 +583,8 @@
       "credit": "Joshua Popps",
       "chapter": "best-29",
       "albums": [
-        "bikes"
+        "bikes",
+        "bike-nights"
       ],
       "favorite": true,
       "wide": false,
@@ -476,7 +600,8 @@
       "chapter": "best-29",
       "albums": [
         "bikes",
-        "night"
+        "night",
+        "on-the-road"
       ],
       "favorite": false,
       "wide": false,
@@ -506,7 +631,8 @@
       "credit": "Joshua Popps",
       "chapter": "best-29",
       "albums": [
-        "night"
+        "night",
+        "bike-nights"
       ],
       "favorite": true,
       "wide": false,
@@ -584,7 +710,8 @@
       "chapter": "best-29",
       "albums": [
         "night",
-        "bikes"
+        "bikes",
+        "bike-nights"
       ],
       "favorite": true,
       "wide": false,
@@ -600,7 +727,8 @@
       "chapter": "best-29",
       "albums": [
         "bikes",
-        "faces"
+        "faces",
+        "on-the-road"
       ],
       "favorite": true,
       "wide": false,
