@@ -1,11 +1,17 @@
 {
   "name": "Joshua Popps",
   "short_name": "Joshua Popps",
+  "id": "/",
   "start_url": "/",
   "scope": "/",
+  "description": "Chrome, shadows, and bad intentions — old Harleys, night photos, free tools.",
   "display": "standalone",
-  "background_color": "#0c0c0b",
-  "theme_color": "#0c0c0b",
+  "background_color": "#E8E0CF",
+  "theme_color": "#E8E0CF",
+  "categories": [
+    "photography",
+    "lifestyle"
+  ],
   "icons": [
     {
       "src": "/icon-192.png",
@@ -18,6 +24,18 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }
